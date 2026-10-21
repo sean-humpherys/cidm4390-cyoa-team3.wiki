@@ -1,7 +1,7 @@
 |PBI# | PBI Title | PBI Suggested By (First name) | ESP | Assignee | Which Sprint Week?|
 |---|---|---|---|---|---|
 |1 | Feature: Create Die Class | Destine | 3 | Dyllanger | 1|
-|2 | Feature: Create Messages Class | Destine | 5 | Destine | 1|
+|2 | Feature: Create Messages class with Languages enum | Destine | 5 | Destine | 1|
 |3 | Feature: Create Weapon Class | Veronica | 3 | Dyllanger | 1|
 |4 | Feature: Create Dragon Class | Dyllanger | 8 | Veronica | 1|
 |5 | Feature: Create Player Class | Dyllanger | 8 | Alyssa | 1|
