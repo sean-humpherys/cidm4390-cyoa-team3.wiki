@@ -1,5 +1,6 @@
 |PBI# | PBI Title | PBI Suggested By (First name) | ESP | Assignee | Which Sprint Week?|
 |---|---|---|---|---|---|
+|0 | Setup .NET Console | | 1 | Dyllanger | 1|
 |1 | Feature: Create Die Class | Destine | 3 | Dyllanger | 1|
 |2 | Feature: Create Weapon Class | Veronica | 3 | Dyllanger | 1|
 |3 | Feature: Create Messages class with Languages Enum | Destine | 5 | Destine | 1|
