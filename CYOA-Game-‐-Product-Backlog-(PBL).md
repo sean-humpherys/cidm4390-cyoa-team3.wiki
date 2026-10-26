@@ -8,7 +8,7 @@
 |5 | Feature: Create Player Class with Race and Occupation Enums | Dyllanger | 8 | Alyssa | 1|
 |6 | KA: Learn How To Write Unit Tests | Destine | 2 | Everyone | 1|
 |7 | Feature: Create Language Files | |  | | 2|
-|8 | Feature: Create Character Creator Class | |  | | 2|
+|8 | Feature: Create Character Creator | |  | | 2|
 |9 | Feature: Create Console Display and Input Class | |  | | 2|
 |10 | Feature: Create Combat Class | | | | 2|
 |11 | Feature: Create Game Class | | |  | 2|
