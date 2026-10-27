@@ -15,4 +15,4 @@
 |12 | Feature: Create Combat Class | | 8| Alyssa | 2|
 |13 | Feature: Create Game Class | | 8| Veronica | 2|
 |14 | Tech Debt: Error Handling in Messages Class | | 3| Destine | 2|
-|13 | Feature: Final Playthrough | | | Dyllanger, Veronica, Destine | 2|
+|13 | Test: Final Playthrough | | | Dyllanger, Veronica, Destine | 2|
