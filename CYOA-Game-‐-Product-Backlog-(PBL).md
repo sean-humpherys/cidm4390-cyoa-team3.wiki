@@ -14,7 +14,7 @@
 |11 | Feature: Create Console Display and Input Class | |  5| Destine | 2|
 |12 | Feature: Create Combat Class | | 8| Alyssa | 2|
 |13 | Feature: Create Game Class | | 8| Veronica | 2|
-|14 | Tech Debt: Error Handling in Messages Class | Destine| 3| Destine | 2|
+|14 | Tech Debt: JSON Error Handling in Messages Class | Destine| 3| Destine | 2|
 |15 | Fix: Replace Null Check in Dragon Taunts with Try-Catch Exception Handling | Veronica| N/A| Veronica| 2|
 |16 | Tech Debt: Add Missed Methods to Player Class | Alyssa| | Alyssa | 2|
 |17 | Test: Final Playthrough | | | Dyllanger, Veronica, Destine | 2|
