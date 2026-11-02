@@ -24,10 +24,13 @@
 |21 | Fix: Update Narrative Text and Ending Resolution Strings in Dialogue.json | | N/A| Veronica, Dyllanger| 2|
 |22 | Fix: Display Errors and Visibly Print Question Repeatedly For Invalid Console Input| | N/A| Destine | 2|
 |23 | Feature: Add Input Method Error Keys And Messages| | 1| Dyllanger| 2|
+|24 | Fix: Pass Translated Error Messages And Questions To Console Input Methods In Game.Cs| | N/A| Veronica| 2|
 
 
  
 
+
+ 
 
  
 
