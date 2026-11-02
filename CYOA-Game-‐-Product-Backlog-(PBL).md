@@ -16,8 +16,22 @@
 |13 | Feature: Create Game Class | | 8| Veronica | 2|
 |14 | Tech Debt: JSON Error Handling in Messages Class | Destine| 3| Destine | 2|
 |15 | Fix: Replace Null Check in Dragon Taunts with Try-Catch Exception Handling | Veronica| N/A| Veronica| 2|
-|16 | Tech Debt: Add Missed Methods to Player Class | Alyssa| | Alyssa | 2|
-|17 | Test: Final Playthrough | | | Dyllanger, Veronica, Destine | 2|
+|16 | Tech Debt: Add Missed Methods to Player Class | Alyssa| 3| Alyssa | 2|
+|17 | Test: Final Playthrough | |5 | Dyllanger, Veronica, Destine | 2|
+|18 | Fix: Validate Character Name Input to Reject Numeric Characters | | N/A| Destine | 2|
+|19 | Fix: Consolidate Character Roll Feedback and Pre-Combat Retreat Handling in Game.cs | | N/A| Veronica| 2|
+|20 | Fix: Combat Loop Resolution, Mid-Battle Retreat, and Taunt Styling in Combat.cs | | N/A| Veronica, Alyssa| 2|
+|21 | Fix: Update Narrative Text and Ending Resolution Strings in Dialogue.json | | N/A| Veronica, Dyllanger| 2|
+|22 | Fix: Display Errors and Visibly Print Question Repeatedly For Invalid Console Input| | N/A| Destine | 2|
+|23 | Feature: Add Input Method Error Keys And Messages| | 1| Dyllanger| 2|
+
+
+ 
+
+
+ 
+
+
 
 
 
